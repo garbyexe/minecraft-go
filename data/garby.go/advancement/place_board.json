@@ -1,0 +1,23 @@
+{
+ "criteria": {
+    "place_board": {
+        "trigger": "minecraft:item_used_on_block",
+        "conditions": {
+            "location": [{
+                "condition": "minecraft:match_tool",
+                "predicate": {
+                    "items": [
+                        "minecraft:husk_spawn_egg"
+                    ],
+                    "components": {
+                        "custom_data": {
+                            "garby.go.board": 1
+                        }
+                    }
+                }
+            }]
+        }
+
+    }
+ }
+}

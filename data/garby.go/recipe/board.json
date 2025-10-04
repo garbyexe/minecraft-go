@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["##B", "#SB", "#BB"],
+  "key": {
+    "#": "minecraft:white_concrete",
+    "B": "minecraft:black_concrete",
+    "S": "#logs"
+  },
+  "category": "misc",
+  "result": {
+    "id": "minecraft:husk_spawn_egg",
+    "components": {
+      "item_name": "Go Board",
+      "entity_data": {
+        "id": "minecraft:block_display",
+        "Tags": ["garby.go", "board-init"],
+        "block_state": { "Name": "minecraft:stripped_birch_log" },
+        "transformation": {
+          "translation": [-0.375, 0.1, -0.375],
+          "left_rotation": [0, 0, 0, 1],
+          "scale": [1.75, 0.1, 1.75],
+          "right_rotation": [0.707, 0, 0, 0.707]
+        }
+      },
+      "custom_data": {
+        "garby.go.board": true
+      }
+    },
+
+    "count": 1
+  }
+}

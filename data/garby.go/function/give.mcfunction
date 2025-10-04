@@ -1,0 +1,1 @@
+give @s minecraft:husk_spawn_egg[item_name="Go Board",entity_data={id:"minecraft:block_display",Tags:["garby.go","board-init"],block_state:{Name:"minecraft:stripped_birch_log"},transformation:{translation:[-0.375,0.1f,-0.375f],left_rotation:[0f,0f,0f,1f],scale:[1.75f,0.1f,1.75f],right_rotation:[0.707f,0f,0f,0.707f]}},custom_data={"garby.go.board":1b}]

@@ -1,0 +1,3 @@
+execute if entity @e[distance=..0.001,type=block_display,tag=garby.go,tag=board_tile] run return run function garby.go:remove_tile
+summon block_display ~ ~ ~ {transformation:{translation:[-0.0328125f,0f,-0.0328125f],left_rotation:[0f,0f,0f,1f],scale:[0.065625f,0.0328125f,0.065625f],right_rotation:[0f,0f,0f,1f]},block_state:{Name:"minecraft:black_concrete"},Tags:["garby.go","board_tile"]}
+function garby.go:post_place

@@ -1,0 +1,21 @@
+{
+    "condition": "entity_properties",
+    "entity": "this",
+    "predicate": {
+        "type_specific": {
+            "type": "minecraft:player",
+            "input": {
+                "sneak": true,
+                "sprint": true
+            },
+            "looking_at": {
+                "type": "minecraft:interaction",
+                "components": {
+                    "custom_data": {
+                        "garby.go.board": true
+                    }
+                }
+            }
+        }  
+    }
+}
